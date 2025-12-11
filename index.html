@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Games Launcher</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="hero-left">
+        <h1>Choose a Game</h1>
+        <p class="subtitle">Three quick games — pick one and play instantly.</p>
+        <div class="controls">
+          <div id="selectedLabel" class="selected-label">No game selected</div>
+          <button id="loadBtn">Play</button>
+          <a id="openNew" class="link" target="_blank" rel="noopener"></a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="mini-frame">Ready to play</div>
+      </div>
+    </header>
+
+    <section class="games-grid" aria-label="Available games">
+      <button class="game-card" data-src="../Card Suffle/index.html">
+        <div class="icon">🂡</div>
+        <div class="meta"><strong>Card Suffle</strong><span>Shuffle & match cards</span></div>
+      </button>
+      <button class="game-card" data-src="../Dice Game/index.html">
+        <div class="icon">🎲</div>
+        <div class="meta"><strong>Dice Game</strong><span>Roll the dice</span></div>
+      </button>
+      <button class="game-card" data-src="../Reaction Time Game/index.html">
+        <div class="icon">⚡</div>
+        <div class="meta"><strong>Reaction Time</strong><span>Test your reflexes</span></div>
+      </button>
+    </section>
+
+    <div class="frame-wrap">
+      <iframe id="gameFrame" src="" title="Game frame"></iframe>
+      <div id="placeholder" class="placeholder">
+        <span>Select a game above to start playing</span>
+      </div>
+    </div>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
